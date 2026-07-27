@@ -1,0 +1,10 @@
+{
+  "name": "ovrfix",
+  "version": "1.0.0",
+  "dependencies": {
+    "is-odd": "3.0.1"
+  },
+  "overrides": {
+    "is-odd": "npm:minimist@1.2.5"
+  }
+}
