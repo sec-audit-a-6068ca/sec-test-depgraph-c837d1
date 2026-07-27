@@ -1,0 +1,7 @@
+{
+  "name": "aliasfix",
+  "version": "1.0.0",
+  "dependencies": {
+    "is-odd": "npm:minimist@1.2.5"
+  }
+}
